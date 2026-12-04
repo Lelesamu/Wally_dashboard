@@ -121,5 +121,11 @@ export class MenuHeaderComponent implements OnInit {
     }
 
     
+    /**
+     * Apertura / chiusura sidebar
+     */
+    openCloseSidebar() {
+        console.log('here')
+    }
 }
 
